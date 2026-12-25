@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <section id="loginView" class="login-wrap">
+    <form id="loginForm" class="card login-card" autocomplete="off">
+      <h1>Faculty Attendance System</h1>
+      <p class="muted">Vasireddy Venkatadri International Technological University</p>
+      <label for="username">Username</label>
+      <input id="username" type="text" required>
+      <label for="password">Password</label>
+      <input id="password" type="password" required>
+      <p id="loginError" class="error" role="alert"></p>
+      <button type="submit" class="btn">Login</button>
+      <div class="demo">
+        <strong>Demo accounts</strong>
+        <div>admin / admin123</div>
+        <div>hod / hod123</div>
+        <div>faculty / faculty123</div>
+        <div>principal / principal123</div>
+      </div>
+    </form>
+  </section>
+
+  <!-- APP -->
+  <section id="appView" class="hidden">
+    <header class="topbar">
+      <div class="brand">FAS</div>
+      <nav id="nav"></nav>
+      <div class="user">
+        <span id="whoami"></span>
+        <button id="logoutBtn" class="btn small secondary">Logout</button>
+      </div>
+    </header>
+    <main id="content" class="container"></main>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
